@@ -24,16 +24,7 @@ Built natively in **Swift** and **SwiftUI** with clean separation of concerns so
 - **Deep Linking (`onOpenURL`):** Supports direct URI routing to core app tabs (`home`, `explore`, `docs`, `ai`, `profile`) for push notifications and external web handoffs.
 - **Design System (`DesignSystemGallery` & `AppColors`):** Custom component tokens supporting both Light and Dark appearances out of the box.
 
----
-
-## 📸 MVP Preview
-*(Upload your 4 simulator screenshots into an `assets/` folder in your repo and link them here)*
-
-| Home & Study Plan | AI Copilot | Profile & Trackers |
-| :---: | :---: | :---: |
-| ![Home](assets/home.png) | ![AI Copilot](assets/ai.png) | ![Profile](assets/profile.png) |
-
----
+--
 
 ## 🗺 Roadmap
 - [x] Core SwiftUI 5-tab navigation & modular ViewModel architecture
